@@ -1,109 +1,211 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Abstract peach artwork: from complexity to order">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Abstract peach artwork: ideas and signals converging through an AI core into layered product cards">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#191310"/>
       <stop offset="52%" stop-color="#271a13"/>
       <stop offset="100%" stop-color="#3b2417"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0.78" cy="0.22" r="0.55">
-      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.30"/>
+    <radialGradient id="glow1" cx="0.72" cy="0.28" r="0.52">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0.18" cy="0.85" r="0.45">
-      <stop offset="0%" stop-color="#fdba74" stop-opacity="0.16"/>
+    <radialGradient id="glow2" cx="0.15" cy="0.20" r="0.38">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="0.16" cy="0.84" r="0.42">
+      <stop offset="0%" stop-color="#fdba74" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#fdba74" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.70"/>
+      <stop offset="45%" stop-color="#fdba74" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#fdba74" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fed7aa" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#fed7aa" stop-opacity="0.10"/>
     </linearGradient>
     <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="55%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="icon" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#fdba74"/>
       <stop offset="100%" stop-color="#fb923c"/>
     </linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#fdba74" stop-opacity="0.08"/>
-      <stop offset="55%" stop-color="#fdba74" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#fdba74" stop-opacity="0.06"/>
+      <stop offset="0%" stop-color="#fdba74" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#fdba74" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fdba74" stop-opacity="0.56"/>
     </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.42"/>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fdba74" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#fdba74" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.48"/>
     </filter>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M36 0H0V36" fill="none" stroke="#fdba74" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
   </defs>
 
+  <!-- 材质层：工程网格底 + 氛围光 -->
   <rect width="1280" height="320" fill="url(#bg)"/>
   <rect width="1280" height="320" fill="url(#grid)"/>
   <rect width="1280" height="320" fill="url(#glow1)"/>
   <rect width="1280" height="320" fill="url(#glow2)"/>
+  <rect width="1280" height="320" fill="url(#glow3)"/>
 
-  <!-- Flowing lines: raw ideas converging toward structure -->
-  <g fill="none" stroke="url(#wave)" stroke-width="2.2" stroke-linecap="round">
-    <path d="M-40 78 C 180 20, 320 230, 560 160 S 880 96, 1180 112"/>
-    <path d="M-40 156 C 190 236, 350 60, 580 148 S 900 212, 1260 154"/>
-    <path d="M-40 238 C 200 162, 340 274, 590 196 S 920 252, 1260 218"/>
-    <path d="M-20 112 C 210 178, 380 112, 610 176 S 900 132, 1200 182" stroke-opacity="0.55"/>
-  </g>
-
-  <!-- Loose, unaligned dots on the left: complexity -->
-  <g fill="#fdba74">
-    <circle cx="86" cy="74" r="7" opacity="0.34"/>
-    <circle cx="142" cy="212" r="4" opacity="0.28"/>
-    <circle cx="196" cy="118" r="10" opacity="0.22"/>
-    <circle cx="238" cy="252" r="5" opacity="0.36"/>
-    <circle cx="286" cy="66" r="4" opacity="0.26"/>
-    <circle cx="330" cy="186" r="8" opacity="0.20"/>
-    <circle cx="386" cy="104" r="5" opacity="0.32"/>
-    <circle cx="430" cy="240" r="6" opacity="0.24"/>
-    <circle cx="478" cy="150" r="4" opacity="0.36"/>
-    <circle cx="120" cy="274" r="3" opacity="0.30"/>
-    <circle cx="356" cy="276" r="3" opacity="0.24"/>
+  <!-- 左上：原始输入信号云，用虚线场域与大颗粒补足左上视觉重量 -->
+  <g fill="none" stroke="#fdba74" stroke-linecap="round">
+    <circle cx="206" cy="108" r="92" stroke-opacity="0.16" stroke-width="1.4" stroke-dasharray="3 9"/>
+    <circle cx="206" cy="108" r="146" stroke-opacity="0.09" stroke-width="1.2" stroke-dasharray="2 12"/>
   </g>
   <g fill="#fb923c">
-    <circle cx="168" cy="162" r="14" opacity="0.24"/>
-    <circle cx="262" cy="198" r="9" opacity="0.28"/>
-    <circle cx="408" cy="72" r="11" opacity="0.22"/>
-    <circle cx="520" cy="224" r="6" opacity="0.32"/>
+    <circle cx="122" cy="62" r="22" opacity="0.24"/>
+    <circle cx="248" cy="82" r="17" opacity="0.28"/>
+    <circle cx="164" cy="150" r="19" opacity="0.22"/>
+    <circle cx="304" cy="58" r="13" opacity="0.28"/>
+    <circle cx="288" cy="168" r="12" opacity="0.24"/>
+    <circle cx="168" cy="162" r="14" opacity="0.30"/>
+    <circle cx="262" cy="198" r="9" opacity="0.34"/>
+    <circle cx="408" cy="72" r="11" opacity="0.28"/>
+    <circle cx="520" cy="224" r="6" opacity="0.34"/>
+  </g>
+  <g fill="#fdba74">
+    <circle cx="86" cy="106" r="7" opacity="0.42"/>
+    <circle cx="142" cy="212" r="4" opacity="0.32"/>
+    <circle cx="196" cy="118" r="10" opacity="0.28"/>
+    <circle cx="238" cy="252" r="5" opacity="0.40"/>
+    <circle cx="286" cy="66" r="4" opacity="0.32"/>
+    <circle cx="330" cy="186" r="8" opacity="0.26"/>
+    <circle cx="386" cy="104" r="5" opacity="0.36"/>
+    <circle cx="430" cy="240" r="6" opacity="0.30"/>
+    <circle cx="120" cy="274" r="3" opacity="0.34"/>
+    <circle cx="356" cy="276" r="3" opacity="0.28"/>
   </g>
 
-  <!-- Ordered glass tiles on the right: shipped products -->
+  <!-- 4 条流线：从左上与左下的信号云汇聚到同一 AI 核心 -->
+  <g fill="none" stroke="url(#wave)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M-40 58 C 150 24, 360 190, 638 160"/>
+    <path d="M-30 124 C 180 182, 360 96, 638 160"/>
+    <path d="M-40 214 C 190 260, 380 200, 638 160"/>
+    <path d="M-20 272 C 200 232, 400 170, 638 160" stroke-opacity="0.70"/>
+  </g>
+  <!-- 已进入收敛通道的信号点（落在流线上） -->
+  <g fill="#fdba74" opacity="0.92">
+    <circle cx="464" cy="142" r="4"/>
+    <circle cx="494" cy="188" r="3.5"/>
+    <circle cx="532" cy="158" r="4.5"/>
+    <circle cx="576" cy="165" r="3.5"/>
+  </g>
+
+  <!-- AI 推理网络：每条边两端都是真实节点 -->
+  <g stroke="#fdba74" stroke-opacity="0.38" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <path d="M470 96 L548 136 L590 104 L638 160"/>
+    <path d="M510 210 L548 136 L598 184 L638 160"/>
+    <path d="M510 210 L556 232 L598 184"/>
+    <path d="M548 136 L638 160"/>
+    <path d="M590 104 L598 184"/>
+  </g>
+  <g fill="#fdba74" opacity="0.95">
+    <circle cx="470" cy="96" r="4"/>
+    <circle cx="510" cy="210" r="3.5"/>
+    <circle cx="548" cy="136" r="5.5"/>
+    <circle cx="556" cy="232" r="3.5"/>
+    <circle cx="590" cy="104" r="4"/>
+    <circle cx="598" cy="184" r="4.5"/>
+  </g>
+  <circle cx="638" cy="160" r="62" fill="url(#coreHalo)"/>
+  <circle cx="638" cy="160" r="21" fill="url(#hero)" stroke="#ffedd5" stroke-opacity="0.75" stroke-width="2" filter="url(#shadow)"/>
+  <path d="M638 146 L641.5 156.5 L652 160 L641.5 163.5 L638 174 L634.5 163.5 L624 160 L634.5 156.5 Z" fill="#1c120d"/>
+
+  <!-- 三条输出光束：精确接到三张堆叠产品卡的左缘 -->
+  <g fill="none" stroke="url(#beam)" stroke-width="1.6" stroke-linecap="round">
+    <path d="M654 152 C 710 136, 770 118, 852 124"/>
+    <path d="M657 158 C 710 156, 750 166, 790 172"/>
+    <path d="M656 168 C 700 186, 706 210, 728 220"/>
+  </g>
+  <g fill="#fdba74" opacity="0.95">
+    <circle cx="846" cy="124" r="3"/>
+    <circle cx="784" cy="172" r="3"/>
+    <circle cx="722" cy="220" r="3"/>
+  </g>
+
+  <!-- 堆叠产品卡：带应用图标、标题栏与界面内容的玻璃卡片，逐层向右上叠起 -->
   <g filter="url(#shadow)">
-    <rect x="656" y="48" width="164" height="104" rx="20" fill="url(#glass)" stroke="#fdba74" stroke-opacity="0.28" stroke-width="1.4"/>
-    <rect x="836" y="48" width="164" height="104" rx="20" fill="url(#glass)" stroke="#fdba74" stroke-opacity="0.28" stroke-width="1.4"/>
-    <rect x="1016" y="48" width="164" height="104" rx="20" fill="url(#glass)" stroke="#fdba74" stroke-opacity="0.28" stroke-width="1.4"/>
-    <rect x="656" y="168" width="164" height="104" rx="20" fill="url(#glass)" stroke="#fdba74" stroke-opacity="0.28" stroke-width="1.4"/>
-    <rect x="836" y="168" width="164" height="104" rx="20" fill="url(#hero)" stroke="#ffedd5" stroke-opacity="0.35" stroke-width="1.4"/>
-    <rect x="1016" y="168" width="164" height="104" rx="20" fill="url(#glass)" stroke="#fdba74" stroke-opacity="0.28" stroke-width="1.4"/>
+    <rect x="728" y="152" width="268" height="136" rx="20" fill="url(#glass)" fill-opacity="0.78" stroke="#fdba74" stroke-opacity="0.30" stroke-width="1.3"/>
+    <rect x="790" y="104" width="268" height="136" rx="20" fill="url(#glass)" fill-opacity="0.90" stroke="#fdba74" stroke-opacity="0.34" stroke-width="1.3"/>
+    <rect x="852" y="56" width="268" height="136" rx="20" fill="url(#hero)" stroke="#ffedd5" stroke-opacity="0.45" stroke-width="1.4"/>
+  </g>
+  <!-- 玻璃卡片顶边高光 + 左侧层级色条 -->
+  <g stroke="url(#glassEdge)" stroke-width="1.4" stroke-linecap="round">
+    <path d="M750 154 H974"/>
+    <path d="M812 106 H1036"/>
+  </g>
+  <g fill="#fdba74" opacity="0.85">
+    <rect x="728" y="244" width="3.5" height="22" rx="1.75"/>
+    <rect x="790" y="196" width="3.5" height="22" rx="1.75"/>
   </g>
 
-  <!-- Minimal, non-textual tile details -->
-  <g fill="#fed7aa">
-    <rect x="680" y="74" width="62" height="9" rx="4.5" opacity="0.48"/>
-    <rect x="680" y="94" width="112" height="7" rx="3.5" opacity="0.20"/>
-    <rect x="680" y="112" width="84" height="7" rx="3.5" opacity="0.20"/>
-
-    <rect x="860" y="74" width="46" height="9" rx="4.5" opacity="0.48"/>
-    <rect x="860" y="94" width="116" height="7" rx="3.5" opacity="0.20"/>
-    <rect x="860" y="112" width="96" height="7" rx="3.5" opacity="0.20"/>
-
-    <rect x="1040" y="74" width="76" height="9" rx="4.5" opacity="0.48"/>
-    <rect x="1040" y="94" width="100" height="7" rx="3.5" opacity="0.20"/>
-    <rect x="1040" y="112" width="112" height="7" rx="3.5" opacity="0.20"/>
-
-    <rect x="680" y="194" width="54" height="9" rx="4.5" opacity="0.48"/>
-    <rect x="680" y="214" width="108" height="7" rx="3.5" opacity="0.20"/>
-    <rect x="680" y="232" width="78" height="7" rx="3.5" opacity="0.20"/>
-
-    <rect x="1040" y="194" width="68" height="9" rx="4.5" opacity="0.48"/>
-    <rect x="1040" y="214" width="104" height="7" rx="3.5" opacity="0.20"/>
-    <rect x="1040" y="232" width="88" height="7" rx="3.5" opacity="0.20"/>
+  <!-- 底层卡可见区：应用图标 + 标题骨架 + 柱状图（Web 工具 / 数据产品） -->
+  <g>
+    <rect x="750" y="250" width="28" height="28" rx="8" fill="url(#icon)" opacity="0.78"/>
+    <g fill="#2a160c" opacity="0.72">
+      <rect x="756" y="266" width="4" height="6" rx="1"/>
+      <rect x="762" y="261" width="4" height="11" rx="1"/>
+      <rect x="768" y="263" width="4" height="9" rx="1"/>
+    </g>
+    <rect x="788" y="254" width="66" height="8" rx="4" fill="#fed7aa" opacity="0.56"/>
+    <rect x="788" y="268" width="104" height="6" rx="3" fill="#fed7aa" opacity="0.26"/>
+    <g fill="#fdba74" opacity="0.42">
+      <rect x="932" y="266" width="6" height="12" rx="2"/>
+      <rect x="944" y="258" width="6" height="20" rx="2"/>
+      <rect x="956" y="262" width="6" height="16" rx="2"/>
+      <rect x="968" y="254" width="6" height="24" rx="2"/>
+    </g>
   </g>
-  <g fill="#fff7ed">
-    <circle cx="862" cy="208" r="12" opacity="0.94"/>
-    <rect x="884" y="198" width="82" height="9" rx="4.5" opacity="0.94"/>
-    <rect x="860" y="226" width="114" height="7" rx="3.5" opacity="0.62"/>
-    <rect x="860" y="242" width="80" height="7" rx="3.5" opacity="0.45"/>
+
+  <!-- 中层卡可见区：应用图标 + 标题骨架 + 宫格内容（iOS App） -->
+  <g>
+    <rect x="812" y="202" width="28" height="28" rx="8" fill="url(#icon)" opacity="0.88"/>
+    <circle cx="826" cy="216" r="8" fill="none" stroke="#2a160c" stroke-opacity="0.72" stroke-width="1.8"/>
+    <path d="M826 211 V216 L830 218" fill="none" stroke="#2a160c" stroke-opacity="0.72" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="850" y="206" width="74" height="8" rx="4" fill="#fed7aa" opacity="0.62"/>
+    <rect x="850" y="220" width="112" height="6" rx="3" fill="#fed7aa" opacity="0.28"/>
+    <g fill="#fdba74" opacity="0.40">
+      <rect x="1004" y="204" width="12" height="10" rx="3"/>
+      <rect x="1020" y="204" width="12" height="10" rx="3"/>
+      <rect x="1004" y="218" width="12" height="10" rx="3"/>
+      <rect x="1020" y="218" width="12" height="10" rx="3"/>
+    </g>
+  </g>
+
+  <!-- 顶层卡（主推 / AI 产品）：窗口栏 + 应用图标 + 内容区 -->
+  <g>
+    <circle cx="876" cy="76" r="3" fill="#fff7ed" opacity="0.92"/>
+    <circle cx="888" cy="76" r="3" fill="#fff7ed" opacity="0.68"/>
+    <circle cx="900" cy="76" r="3" fill="#fff7ed" opacity="0.46"/>
+    <path d="M872 90 H1100" stroke="#fff7ed" stroke-opacity="0.42" stroke-width="1"/>
+    <rect x="876" y="102" width="36" height="36" rx="10" fill="#fff7ed" opacity="0.94"/>
+    <path d="M894 110 L897 118 L905 121 L897 124 L894 132 L891 124 L883 121 L891 118 Z" fill="#fb923c"/>
+    <rect x="924" y="108" width="86" height="9" rx="4.5" fill="#fff7ed" opacity="0.96"/>
+    <rect x="924" y="124" width="122" height="6" rx="3" fill="#fff7ed" opacity="0.66"/>
+    <path d="M1100 110 L1103 118 L1111 121 L1103 124 L1100 132 L1097 124 L1089 121 L1097 118 Z" fill="#fff7ed" opacity="0.94"/>
+    <rect x="876" y="150" width="224" height="28" rx="9" fill="#fff7ed" opacity="0.18"/>
+    <g stroke="#fff7ed" stroke-opacity="0.92" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M888 170 L912 162 L936 166 L960 156 L984 161 L1008 153 L1032 158 L1088 154"/>
+    </g>
+    <g fill="#fff7ed" opacity="0.98">
+      <circle cx="960" cy="156" r="2.8"/>
+      <circle cx="1008" cy="153" r="2.8"/>
+    </g>
   </g>
 </svg>

@@ -1,2 +1,7 @@
 /.workbuddy
 /tmp
+
+*.miora
+*.html
+
+.DS_Store
