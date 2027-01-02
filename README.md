@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" alt="Qiuchi (gtopia) — Indie Developer, Full-stack & Product Design" width="100%">
-</picture>
-
 # 👋 秋池 (gtopia)
 
 **Indie Developer · Full-stack & Product Design** — 7 years as a Senior Frontend Engineer at NetEase, now designing and shipping ToC products independently at [LionCat Tech](https://lioncat.site/en).
